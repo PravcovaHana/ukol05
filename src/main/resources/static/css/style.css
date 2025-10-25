@@ -26,3 +26,48 @@ main {
     border-radius: 1rem;
     background-color: rgba(255, 255, 255, 0.5);
 }
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+}
+
+.registrace {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid silver;
+    border-radius: 10px;
+    background-color: aliceblue;
+    box-shadow: 0 0 10px darkgray;
+}
+
+.registrace .radek {
+    display: block;
+    margin-top: 1em;
+}
+
+.registrace .skupina {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.registrace .controls.radek {
+    display: flex;
+    justify-content: center;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+header {
+    margin-bottom: 2rem;
+}
